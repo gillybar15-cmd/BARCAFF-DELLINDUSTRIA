@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bar Caffè dell'Industria - Berlingo</title>
+<style>
+body{margin:0;background:#0C0C0C;color:#fff;font-family:Arial,sans-serif}
+header{padding:20px;display:flex;justify-content:space-between;border-bottom:1px solid #D2C4AA}
+.logo{color:#D2C4AA;font-weight:bold}
+.hero{padding:50px 20px;text-align:center}
+.hero h1{font-size:42px;line-height:1.1;margin:10px 0}
+.beige{color:#D2C4AA}
+.btn{display:inline-block;padding:14px 22px;border-radius:30px;text-decoration:none;font-weight:bold;margin:8px}
+.btn-beige{background:#D2C4AA;color:#000}
+.btn-white{border:2px solid #fff;color:#fff}
+.card{background:#1c1c1c;border:1px solid #D2C4AA;border-radius:16px;padding:18px;margin:14px}
+input,textarea,select{width:100%;padding:12px;margin:8px 0;border-radius:10px;border:0}
+section{padding:20px;max-width:700px;margin:auto}
+.qrbox{background:#E8E0CD;color:#000;border-radius:20px;padding:22px;text-align:center}
+img{width:100%;border-radius:12px}
+</style></head><body>
+<header><div class="logo">CAFFÈ DELL'INDUSTRIA • BERLINGO</div><div>Via Primo Maggio</div></header>
+<div class="hero">
+<div class="beige">BAR • BERLINGO</div>
+<h1>CAFFÈ<br>DELL'INDUSTRIA</h1>
+<p>Colazioni • Aperitivi • Serate</p>
+<a class="btn btn-beige" href="https://wa.me/390000000000">PRENOTA TAVOLO</a>
+<a class="btn btn-white" href="#upload">CARICA FOTO →</a>
+</div>
+
+<section><h2>PROSSIMI EVENTI</h2>
+<div class="card"><b>VEN 19 DIC - Aperitivo XL</b><p>DJ Set + Tagliere</p><div id="gallery-ven"></div></div>
+<div class="card"><b>SAB 20 DIC - Notte Industria</b><p>Cocktail & Live</p></div>
+<div class="card"><b>DOM 21 DIC - Brunch</b><p>Dalle 11:00</p></div>
+</section>
+
+<section id="upload"><div class="qrbox">
+<h2>ERI QUI STASERA?</h2><p>Carica le tue foto migliori. Le più belle le pubblichiamo noi.</p>
+<input id="nome" placeholder="Il tuo nome">
+<input id="ig" placeholder="@Instagram (facoltativo)">
+<input type="file" id="file" accept="image/*">
+<label><input type="checkbox" id="consenso" style="width:auto"> Accetto che la foto venga pubblicata sul sito</label>
+<br><button onclick="carica()" style="padding:14px 24px;border-radius:20px;background:#000;color:#fff;border:0;font-weight:bold">CARICA FOTO</button>
+<p id="msg"></p>
+</div></section>
+
+<section><h2>INFO</h2><p>Via Primo Maggio, Berlingo (BS)<br>18+ dopo le 22:00<br>Instagram • WhatsApp • Mappa</p>
+<p><a href="#admin" style="color:#D2C4AA">Area Admin</a></p></section>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL = https://rleszyaymtyhvqbpwwva.supabase.co/rest/v1/;
+const SUPABASE_KEY = sb_publishable_u3ZII11DZ5jVCPO0VUQ8Xw_VH4w85Pm;
+const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+async function carica(){
+  const file = document.getElementById('file').files[0];
+  const nome = document.getElementById('nome').value;
+  const ig = document.getElementById('ig').value;
+  const ok = document.getElementById('consenso').checked;
+  if(!file){ alert("Scegli una foto"); return; }
+  if(!ok){ alert("Spunta il consenso"); return; }
+  document.getElementById('msg').innerText = "Caricamento...";
+  const nomeFile = Date.now() + "-" + file.name;
+  const { error: upErr } = await supabase.storage.from('foto-serate').upload(nomeFile, file);
+  if(upErr){ alert("Errore upload: " + upErr.message); return; }
+  const { data } = supabase.storage.from('foto-serate').getPublicUrl(nomeFile);
+  const { error } = await supabase.from('photos').insert({ name: nome, instagram: ig, image_url: data.publicUrl, status: 'pending' });
+  if(error){ alert(error.message); return; }
+  document.getElementById('msg').innerText = "Grazie! Se viene scelta la vedrai negli Eventi ❤️";
+}
+</script>
+</body></html>
