@@ -1,85 +1,46 @@
 <!DOCTYPE html>
 <html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bar Caffè dell'Industria - Berlingo</title><
-                                                    <!-- FOTO LOCALE -->
-<div style="margin:20px 0;">
-  <img src="locale1.jpg" style="width:100%; border-radius:16px; border:1px solid #D2C4AA;">
-  <p style="color:#D2C4AA; font-size:13px; margin-top:8px;">Il nostro bancone • Luci viola, bicchieri pronti, serata che inizia</p>
-</div>
-
-<!-- GALLERIA LOCALE -->
-<h2 style="margin-top:30px;">IL LOCALE</h2>
-<div style="display:flex; gap:10px; overflow-x:auto;">
-  <img src="locale1.jpg" style="width:220px; height:280px; object-fit:cover; border-radius:14px;">
-  <img src="locale1.jpg" style="width:220px; height:280px; object-fit:cover; border-radius:14px; opacity:0.7;">
-  <img src="locale1.jpg" style="width:220px; height:280px; object-fit:cover; border-radius:14px; opacity:0.7;">
-</div>
-<p style="font-size:13px; color:#D2C4AA;">Quando mi mandi altre 2 foto del locale (sala + esterno), ti cambio le ultime 2 e la gallery è completa.</p>
+<title>Caffè dell'Industria - Berlingo</title>
 <style>
-body{margin:0;background:#0C0C0C;color:#fff;font-family:Arial,sans-serif}
-header{padding:20px;display:flex;justify-content:space-between;border-bottom:1px solid #D2C4AA}
-.logo{color:#D2C4AA;font-weight:bold}
-.hero{padding:50px 20px;text-align:center}
-.hero h1{font-size:42px;line-height:1.1;margin:10px 0}
-.beige{color:#D2C4AA}
-.btn{display:inline-block;padding:14px 22px;border-radius:30px;text-decoration:none;font-weight:bold;margin:8px}
-.btn-beige{background:#D2C4AA;color:#000}
-.btn-white{border:2px solid #fff;color:#fff}
-.card{background:#1c1c1c;border:1px solid #D2C4AA;border-radius:16px;padding:18px;margin:14px}
-input,textarea,select{width:100%;padding:12px;margin:8px 0;border-radius:10px;border:0}
-section{padding:20px;max-width:700px;margin:auto}
-.qrbox{background:#E8E0CD;color:#000;border-radius:20px;padding:22px;text-align:center}
-img{width:100%;border-radius:12px}
+*{box-sizing:border-box} body{margin:0;background:#0B0B0B;color:#fff;font-family:Arial,sans-serif}
+.top{padding:14px 16px;display:flex;justify-content:space-between;font-size:12px;letter-spacing:1px;color:#D2C4AA;border-bottom:1px solid #2a2a2a}
+.hero{padding:28px 16px 10px;text-align:center}
+.hero small{color:#D2C4AA;letter-spacing:3px}
+.hero h1{font-size:48px;line-height:0.95;margin:12px 0}
+.hero p{color:#ccc}
+img{width:100%;border-radius:16px;display:block}
+.btn{display:block;padding:16px;border-radius:30px;text-align:center;text-decoration:none;font-weight:900;margin:10px 0}
+.gold{background:#D2C4AA;color:#000} .white{border:2px solid #fff;color:#fff}
+section{padding:18px;max-width:700px;margin:auto}
+h2{letter-spacing:2px;font-size:18px}
+.card{background:#171717;border:1px solid #2d2d2d;border-radius:16px;padding:16px;margin:12px 0}
+.card b{font-size:17px} .tag{display:inline-block;background:#D2C4AA;color:#000;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:900}
+.gal{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+.gal img{width:220px;height:300px;object-fit:cover;flex-shrink:0}
+.qr{background:#E8E0CD;color:#111;border-radius:20px;padding:22px;text-align:center}
+.qr h2{color:#000} input{width:100%;padding:13px;border-radius:12px;border:0;margin:7px 0}
+.btn-black{background:#000;color:#fff;border:0;width:100%;padding:15px;border-radius:20px;font-weight:900}
+footer{padding:20px;text-align:center;color:#999;font-size:13px}
 </style></head><body>
-<header><div class="logo">CAFFÈ DELL'INDUSTRIA • BERLINGO</div><div>Via Primo Maggio</div></header>
-<div class="hero">
-<div class="beige">BAR • BERLINGO</div>
-<h1>CAFFÈ<br>DELL'INDUSTRIA</h1>
-<p>Colazioni • Aperitivi • Serate</p>
-<a class="btn btn-beige" href="https://wa.me/390000000000">PRENOTA TAVOLO</a>
-<a class="btn btn-white" href="#upload">CARICA FOTO →</a>
-</div>
-
+<div class="top"><b>CAFFÈ DELL'INDUSTRIA</b><span>BERLINGO • VIA PRIMO MAGGIO</span></div>
+<div class="hero"><small>BAR • BERLINGO</small><h1>CAFFÈ<br>DELL'INDUSTRIA</h1><p>Colazioni • Aperitivi • Serate</p>
+<img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=900&q=80" alt="Locale">
+<p style="color:#D2C4AA;font-size:13px">Il nostro bancone • Luci calde, bicchieri pronti</p>
+<a class="btn gold" href="https://wa.me/390000000000?text=Ciao%20voglio%20prenotare%20un%20tavolo">PRENOTA TAVOLO SU WHATSAPP</a>
+<a class="btn white" href="#foto">CARICA FOTO →</a></div>
 <section><h2>PROSSIMI EVENTI</h2>
-<div class="card"><b>VEN 19 DIC - Aperitivo XL</b><p>DJ Set + Tagliere</p><div id="gallery-ven"></div></div>
-<div class="card"><b>SAB 20 DIC - Notte Industria</b><p>Cocktail & Live</p></div>
-<div class="card"><b>DOM 21 DIC - Brunch</b><p>Dalle 11:00</p></div>
-</section>
-
-<section id="upload"><div class="qrbox">
-<h2>ERI QUI STASERA?</h2><p>Carica le tue foto migliori. Le più belle le pubblichiamo noi.</p>
-<input id="nome" placeholder="Il tuo nome">
-<input id="ig" placeholder="@Instagram (facoltativo)">
-<input type="file" id="file" accept="image/*">
-<label><input type="checkbox" id="consenso" style="width:auto"> Accetto che la foto venga pubblicata sul sito</label>
-<br><button onclick="carica()" style="padding:14px 24px;border-radius:20px;background:#000;color:#fff;border:0;font-weight:bold">CARICA FOTO</button>
-<p id="msg"></p>
-</div></section>
-
-<section><h2>INFO</h2><p>Via Primo Maggio, Berlingo (BS)<br>18+ dopo le 22:00<br>Instagram • WhatsApp • Mappa</p>
-<p><a href="#admin" style="color:#D2C4AA">Area Admin</a></p></section>
-
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script>
-const SUPABASE_URL = https://rleszyaymtyhvqbpwwva.supabase.co/rest/v1/;
-const SUPABASE_KEY = sb_publishable_u3ZII11DZ5jVCPO0VUQ8Xw_VH4w85Pm;
-const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
-
-async function carica(){
-  const file = document.getElementById('file').files[0];
-  const nome = document.getElementById('nome').value;
-  const ig = document.getElementById('ig').value;
-  const ok = document.getElementById('consenso').checked;
-  if(!file){ alert("Scegli una foto"); return; }
-  if(!ok){ alert("Spunta il consenso"); return; }
-  document.getElementById('msg').innerText = "Caricamento...";
-  const nomeFile = Date.now() + "-" + file.name;
-  const { error: upErr } = await supabase.storage.from('foto-serate').upload(nomeFile, file);
-  if(upErr){ alert("Errore upload: " + upErr.message); return; }
-  const { data } = supabase.storage.from('foto-serate').getPublicUrl(nomeFile);
-  const { error } = await supabase.from('photos').insert({ name: nome, instagram: ig, image_url: data.publicUrl, status: 'pending' });
-  if(error){ alert(error.message); return; }
-  document.getElementById('msg').innerText = "Grazie! Se viene scelta la vedrai negli Eventi ❤️";
-}
-</script>
+<div class="card"><span class="tag">VEN 19 DIC</span><br><br><b>Aperitivo XL</b><p>DJ Set + Tagliere • Dalle 18:30</p></div>
+<div class="card"><span class="tag">SAB 20 DIC</span><br><br><b>Notte Industria</b><p>Cocktail & Live • Dalle 21:00</p></div>
+<div class="card"><span class="tag">DOM 21 DIC</span><br><br><b>Brunch</b><p>Dalle 11:00 • Dolce + Salato</p></div></section>
+<section><h2>IL LOCALE</h2><div class="gal">
+<img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600&q=80">
+<img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600&q=80">
+<img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=600&q=80">
+</div><p style="color:#aaa;font-size:14px">Scorri per vedere il locale →</p></section>
+<section id="foto"><div class="qr"><h2>ERI QUI STASERA?</h2><p>Carica la tua foto migliore. Le più belle le pubblichiamo noi.</p>
+<input placeholder="Il tuo nome"><input placeholder="@Instagram (facoltativo)"><br><br>
+<a class="btn btn-black" href="https://forms.gle/" style="display:block">CARICA FOTO</a>
+<p style="font-size:12px;color:#555">Cliccando accetti che la foto venga pubblicata dal locale.</p></div></section>
+<section><h2>INFO</h2><p>Via Primo Maggio, Berlingo (BS)<br>Aperto tutti i giorni • 18+ dopo le 22:00<br>Seguici su Instagram</p></section>
+<footer>Caffè dell'Industria © 2026 - Berlingo</footer>
 </body></html>
