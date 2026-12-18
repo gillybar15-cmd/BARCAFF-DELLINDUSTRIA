@@ -4,25 +4,39 @@
 <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@1,800;1,900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box} body{margin:0;background:#0B0B0B;color:#fff;font-family:Arial,sans-serif;text-align:center}
-.top{padding:16px;font-size:12px;letter-spacing:2px;color:#D2C4AA;border-bottom:1px solid #2a2a2a}
-.nav{display:flex;justify-content:center;gap:8px;padding:10px;flex-wrap:wrap;background:#111;position:sticky;top:0;z-index:10}
-.nav a{color:#D2C4AA;text-decoration:none;font-size:12px;font-weight:900;letter-spacing:1px;padding:8px 12px;border:1px solid #2a2a2a;border-radius:20px}
-.logo{width:220px;height:220px;object-fit:cover;border-radius:50%;margin:20px auto 0;display:block;border:2px solid #D2C4AA}
-h1{font-family:'Nunito',Arial,sans-serif;font-style:italic!important;font-weight:900;font-size:46px;line-height:0.95;margin:14px 0;letter-spacing:-1px}
+.top{padding:14px;font-size:11px;letter-spacing:2px;color:#D2C4AA;border-bottom:1px solid #2a2a2a}
+.logo{width:320px;height:320px;object-fit:cover;border-radius:50%;margin:26px auto 0;display:block;border:3px solid #D2C4AA}
+h1{font-family:'Nunito',Arial,sans-serif;font-style:italic!important;font-weight:900;font-size:50px;line-height:0.95;margin:16px 0;letter-spacing:-1px}
 .hero{padding:10px 16px} .hero p{color:#ccc}
 .foto{width:100%;border-radius:16px;display:block}
 .btn{display:block;padding:16px;border-radius:30px;text-align:center;text-decoration:none;font-weight:900;margin:10px 16px}
-section{padding:18px;max-width:700px;margin:auto;text-align:left}
-h2{font-family:'Nunito',Arial,sans-serif;font-style:italic!important;font-weight:900;letter-spacing:1px;font-size:20px;text-align:left}
-.card{background:#171717;border:1px solid #2d2d2d;border-radius:16px;padding:16px;margin:12px 0}
+section{padding:14px 18px;max-width:700px;margin:auto;text-align:left}
+h2{font-family:'Nunito',Arial,sans-serif;font-style:italic!important;font-weight:900;letter-spacing:1px;font-size:22px;text-align:left;margin:0}
+.card{background:#171717;border:1px solid #2d2d2d;border-radius:18px;padding:18px;margin:14px 0}
 .tag{display:inline-block;background:#D2C4AA;color:#000;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:900}
-.gal{display:flex;gap:10px;overflow-x:auto}
+.gal{display:flex;gap:10px;overflow-x:auto;margin-top:12px}
 .gal img{width:260px;height:340px;object-fit:cover;flex-shrink:0;border-radius:16px}
 .gal video{width:260px;height:340px;object-fit:cover;flex-shrink:0;border-radius:16px;background:#000}
-.qr{background:#E8E0CD;color:#111;border-radius:20px;padding:22px;text-align:center}
+.qr{background:#E8E0CD;color:#111;border-radius:20px;padding:22px;text-align:center;margin-top:16px}
 details.card summary{cursor:pointer;list-style:none}
 details.card summary::-webkit-details-marker{display:none}
 .dettaglio{margin-top:14px;border-top:1px solid #333;padding-top:14px;color:#ccc;line-height:1.6}
 .dettaglio b{color:#fff}
+.menu-btn{display:flex;justify-content:space-between;align-items:center}
+.menu-btn span{font-size:22px;color:#D2C4AA;font-weight:900}
 .social{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
-.social a{background:#222;color
+.social a{background:#222;color:#fff;text-decoration:none;padding:12px 16px;border-radius:30px;font-weight:900;font-size:14px;border:1px solid #333}
+footer{padding:20px;text-align:center;color:#999;font-size:13px}
+</style></head><body>
+<div class="top">BERLINGO • VIA PRIMO MAGGIO</div>
+
+<!-- LOGO GRANDE IN EVIDENZA -->
+<div id="home"><img class="logo" src="logo2.jpg"><h1>CAFFÈ<br>DELL'INDUSTRIA</h1><div class="hero"><p>Colazioni • Aperitivi • Serate</p><img class="foto" src="locale1.jpg"><p style="color:#D2C4AA;font-size:13px">Il nostro bancone • Luci viola, bicchieri pronti</p></div></div>
+
+<!-- SEZIONI SEPARATE, OGNUNA CON LA SUA APERTURA -->
+<section>
+<p style="text-align:center;color:#D2C4AA;font-size:12px;letter-spacing:2px;font-weight:900">SCOPRI IL LOCALE ↓</p>
+
+<details class="card"><summary class="menu-btn"><h2>COLAZIONI</h2><span>+</span></summary><div class="dettaglio"><p>La giornata parte da qui. Caffè, cappuccino, brioches calde e dolci freschi, serviti con calma al mattino. Il posto giusto per iniziare bene, da soli o con chi vuoi.</p><div class="gal"><img src="colazione1.jpg"><img src="colazione2.jpg"></div><p style="color:#888;font-size:13px">Brioches, caffè e dolci freschi ogni mattina.</p></div></details>
+
+<details class="card"><summary class="menu-btn"><h2>APERITIVI</h2>
