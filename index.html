@@ -1,81 +1,45 @@
 <!DOCTYPE html>
 <html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bar Caffè dell'Industria - Berlingo</title>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@1,800;1,900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box} body{margin:0;background:#0B0B0B;color:#fff;font-family:Arial,sans-serif;text-align:center}
-.top{padding:14px;font-size:11px;letter-spacing:2px;color:#D2C4AA;border-bottom:1px solid #2a2a2a;position:relative}
-.logo{width:320px;height:320px;object-fit:cover;border-radius:50%;margin:26px auto 0;display:block;border:3px solid #D2C4AA}
-h1{font-family:'Nunito',Arial,sans-serif;font-style:italic!important;font-weight:900;font-size:50px;line-height:0.95;margin:16px 0;letter-spacing:-1px}
+.top{padding:16px;font-size:12px;letter-spacing:2px;color:#D2C4AA;border-bottom:1px solid #2a2a2a}
+.nav{display:flex;justify-content:center;gap:8px;padding:10px;flex-wrap:wrap;background:#111;position:sticky;top:0;z-index:10}
+.nav a{color:#D2C4AA;text-decoration:none;font-size:12px;font-weight:900;letter-spacing:1px;padding:8px 12px;border:1px solid #2a2a2a;border-radius:20px}
+.logo{width:100%;max-width:520px;height:auto;display:block;margin:24px auto 10px;border-radius:14px;border:2px solid #D2C4AA}
 .hero{padding:10px 16px} .hero p{color:#ccc}
+.foto-tonda{width:260px;height:260px;object-fit:cover;border-radius:50%;display:block;margin:18px auto;border:3px solid #D2C4AA}
 .foto{width:100%;border-radius:16px;display:block}
 .btn{display:block;padding:16px;border-radius:30px;text-align:center;text-decoration:none;font-weight:900;margin:10px 16px}
-section{padding:14px 18px;max-width:700px;margin:auto;text-align:left;scroll-margin-top:80px}
-h2{font-family:'Nunito',Arial,sans-serif;font-style:italic!important;font-weight:900;letter-spacing:1px;font-size:22px;text-align:left;margin:0}
-.card{background:#171717;border:1px solid #2d2d2d;border-radius:18px;padding:18px;margin:14px 0}
+section{padding:18px;max-width:700px;margin:auto;text-align:left}
+h2{letter-spacing:2px;font-size:18px;text-align:left}
+.card{background:#171717;border:1px solid #2d2d2d;border-radius:16px;padding:16px;margin:12px 0}
 .tag{display:inline-block;background:#D2C4AA;color:#000;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:900}
-.gal{display:flex;gap:10px;overflow-x:auto;margin-top:12px}
+.gal{display:flex;gap:10px;overflow-x:auto}
 .gal img{width:260px;height:340px;object-fit:cover;flex-shrink:0;border-radius:16px}
 .gal video{width:260px;height:340px;object-fit:cover;flex-shrink:0;border-radius:16px;background:#000}
-.qr{background:#E8E0CD;color:#111;border-radius:20px;padding:22px;text-align:center;margin-top:16px}
+.qr{background:#E8E0CD;color:#111;border-radius:20px;padding:22px;text-align:center}
 details.card summary{cursor:pointer;list-style:none}
 details.card summary::-webkit-details-marker{display:none}
 .dettaglio{margin-top:14px;border-top:1px solid #333;padding-top:14px;color:#ccc;line-height:1.6}
 .dettaglio b{color:#fff}
-.menu-btn{display:flex;justify-content:space-between;align-items:center}
-.menu-btn span{font-size:22px;color:#D2C4AA;font-weight:900}
-/* MENU 3 PUNTINI */
-.menu-wrap{position:fixed;top:10px;right:12px;z-index:100}
-.menu-btn-top{background:#1a1a1a;border:1px solid #333;color:#fff;font-size:26px;line-height:1;width:48px;height:48px;border-radius:50%;cursor:pointer}
-.menu-list{display:none;position:absolute;top:56px;right:0;background:#1a1a1a;border:1px solid #333;border-radius:16px;overflow:hidden;width:220px;text-align:left;box-shadow:0 10px 30px rgba(0,0,0,.6)}
-.menu-list.open{display:block}
-.menu-list a{display:block;padding:14px 16px;color:#fff;text-decoration:none;font-weight:900;font-size:15px;border-bottom:1px solid #2a2a2a}
-.menu-list a:last-child{border-bottom:none}
-.menu-list a:active{background:#2a2a2a}
 .social{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
 .social a{background:#222;color:#fff;text-decoration:none;padding:12px 16px;border-radius:30px;font-weight:900;font-size:14px;border:1px solid #333}
 footer{padding:20px;text-align:center;color:#999;font-size:13px}
+.presentazione{text-align:center;color:#ccc;line-height:1.6;padding:0 10px}
 </style></head><body>
-
-<!-- 3 PUNTINI IN ALTO A DESTRA -->
-<div class="menu-wrap">
-<button class="menu-btn-top" onclick="document.getElementById('menu').classList.toggle('open')">⋮</button>
-<div id="menu" class="menu-list">
-<a href="#home" onclick="document.getElementById('menu').classList.remove('open')">🏠 Home</a>
-<a href="#colazioni" onclick="document.getElementById('menu').classList.remove('open')">☕ Colazioni</a>
-<a href="#aperitivi" onclick="document.getElementById('menu').classList.remove('open')">🍹 Aperitivi</a>
-<a href="#pranzi" onclick="document.getElementById('menu').classList.remove('open')">🍽️ Pranzi</a>
-<a href="#serate" onclick="document.getElementById('menu').classList.remove('open')">🌙 Serate</a>
-<a href="#eventi" onclick="document.getElementById('menu').classList.remove('open')">🎉 Eventi</a>
-<a href="#info" onclick="document.getElementById('menu').classList.remove('open')">📍 Info & Dove Trovarci</a>
-</div>
-</div>
-
 <div class="top">BERLINGO • VIA PRIMO MAGGIO</div>
-
-<!-- LOGO GRANDE IN EVIDENZA -->
-<div id="home"><img class="logo" src="logo2.jpg"><h1>CAFFÈ<br>DELL'INDUSTRIA</h1><div class="hero"><p>Colazioni • Aperitivi • Serate</p><img class="foto" src="locale1.jpg"><p style="color:#D2C4AA;font-size:13px">Il nostro bancone • Luci viola, bicchieri pronti</p></div></div>
-
-<!-- SEZIONI SEPARATE -->
-<section>
-<p style="text-align:center;color:#D2C4AA;font-size:12px;letter-spacing:2px;font-weight:900">SCOPRI IL LOCALE ↓</p>
-
-<details class="card" id="colazioni"><summary class="menu-btn"><h2>COLAZIONI</h2><span>+</span></summary><div class="dettaglio"><p>La giornata parte da qui. Caffè, cappuccino, brioches calde e dolci freschi, serviti con calma al mattino. Il posto giusto per iniziare bene, da soli o con chi vuoi.</p><div class="gal"><img src="colazione1.jpg"><img src="colazione2.jpg"></div><p style="color:#888;font-size:13px">Brioches, caffè e dolci freschi ogni mattina.</p></div></details>
-
-<details class="card" id="aperitivi"><summary class="menu-btn"><h2>APERITIVI</h2><span>+</span></summary><div class="dettaglio"><p>Il nostro aperitivo è il momento più amato. Spritz, cocktail e taglieri da condividere, con vista sul bancone e musica in sottofondo. Vieni a staccare dopo il lavoro.</p><div class="gal"><img src="aperitivo1.jpg"><img src="aperitivo2.jpg"></div><p style="color:#888;font-size:13px">Aperitivo con tagliere e drink preparati al momento.</p></div></details>
-
-<details class="card" id="pranzi"><summary class="menu-btn"><h2>PRANZI</h2><span>+</span></summary><div class="dettaglio"><p>A pranzo ti aspettiamo con piatti semplici e veloci, perfetti per una pausa dal lavoro o un pranzo in compagnia. Ingredienti buoni, porzioni giuste e servizio rapido.</p><div class="gal"><img src="pranzo1.jpg"><img src="pranzo2.jpg"></div><p style="color:#888;font-size:13px">Pranzi veloci e gustosi, tutti i giorni.</p></div></details>
-
-<details class="card" id="serate"><summary class="menu-btn"><h2>LE NOSTRE SERATE</h2><span>+</span></summary><div class="dettaglio"><p>Quando cala la sera il Caffè dell'Industria cambia volto: luci basse, musica, cocktail preparati al momento e l'atmosfera giusta per stare con gli amici. Aperitivi, DJ set e serate a tema, sempre in compagnia.</p><div class="gal"><img src="locale1.jpg"><video src="serata1.mp4" controls playsinline></video></div><p style="color:#888;font-size:13px">Foto e video delle nostre serate.</p></div></details>
-</section>
-
-<!-- EVENTI -->
-<section id="eventi" style="border-top:2px solid #D2C4AA"><h2 style="font-size:22px">PROSSIMI EVENTI</h2><p style="color:#ccc">Tutti gli eventi del Caffè dell'Industria. Clicca sull'evento per vedere i dettagli.</p>
-<details class="card"><summary><span class="tag">GIO 24 DIC</span><br><br><b style="font-size:18px">La Serata della Vigilia</b><p>La vigilia si festeggia da noi • Dalle 21:00</p><p style="color:#D2C4AA;font-weight:900;font-size:13px">CLICCA PER VEDERE I DETTAGLI →</p></summary><div class="dettaglio"><b>La Serata della Vigilia - Giovedì 24 Dicembre</b><br><br>- Sconti sui cocktail<br>- Sconti sugli shot<br>- ___________________________<br>- ___________________________<br>- ___________________________<br><br>Ti aspettiamo per festeggiare la vigilia insieme a noi.
-<div class="qr"><h2 style="text-align:center;color:#111">ERI QUI STASERA?</h2><p>Una vigilia unica, ricca di divertimento. Hai passato una bella serata? Carica la tua foto migliore. Le più belle le pubblichiamo noi.</p><br><a class="btn" style="background:#000;color:#fff;border-radius:20px;margin:0" href="https://docs.google.com/forms/d/e/1FAIpQLSe-nBvA2i1sWpA3_Lcki4A6wfYhWBioyroa0-2O97G-5UXmXQ/viewform?usp=publish-editor">CARICA LE TUE FOTO MIGLIORI</a><p style="font-size:12px;color:#555">Decidiamo sempre noi quali foto pubblicare.</p></div>
-</div></details>
+<div class="nav"><a href="#home">HOME</a><a href="#colazioni">COLAZIONI</a><a href="#aperitivi">APERITIVI</a><a href="#pranzi">PRANZI</a><a href="#serate">SERATE</a><a href="#eventi">EVENTI</a></div>
+<div id="home"><img class="logo" src="logo2.jpg"><div class="hero"><p>Colazioni • Aperitivi • Serate</p><img class="foto-tonda" src="locale1.jpg"><p class="presentazione">[QUI METTIAMO LA TUA PRESENTAZIONE DEL LOCALE]</p></div></div>
+<section id="colazioni"><h2>COLAZIONI</h2><p style="color:#ccc">La giornata parte da qui. Caffè, cappuccino, brioches calde e dolci freschi, serviti con calma al mattino. Il posto giusto per iniziare bene, da soli o con chi vuoi.</p><div class="gal"><img src="colazione1.jpg"><img src="colazione2.jpg"></div><p style="color:#888;font-size:13px">Brioches, caffè e dolci freschi ogni mattina.</p></section>
+<section id="aperitivi"><h2>APERITIVI</h2><p style="color:#ccc">Il nostro aperitivo è il momento più amato. Spritz, cocktail e taglieri da condividere, con vista sul bancone e musica in sottofondo. Vieni a staccare dopo il lavoro.</p><div class="gal"><img src="aperitivo1.jpg"><img src="aperitivo2.jpg"></div><p style="color:#888;font-size:13px">Aperitivo con tagliere e drink preparati al momento.</p></section>
+<section id="pranzi"><h2>PRANZI</h2><p style="color:#ccc">A pranzo ti aspettiamo con piatti semplici e veloci, perfetti per una pausa dal lavoro o un pranzo in compagnia. Ingredienti buoni, porzioni giuste e servizio rapido.</p><div class="gal"><img src="pranzo1.jpg"><img src="pranzo2.jpg"></div><p style="color:#888;font-size:13px">Pranzi veloci e gustosi, tutti i giorni.</p></section>
+<section id="serate"><h2>LE NOSTRE SERATE</h2><p style="color:#ccc">Quando cala la sera il Caffè dell'Industria cambia volto: luci basse, musica, cocktail preparati al momento e l'atmosfera giusta per stare con gli amici. Aperitivi, DJ set e serate a tema, sempre in compagnia.</p><div class="gal"><img src="locale1.jpg"><video src="serata1.mp4" controls playsinline></video></div><p style="color:#888;font-size:13px">Foto e video delle nostre serate.</p></section>
+<section id="eventi" style="border-top:2px solid #D2C4AA"><h2>PROSSIMI EVENTI</h2><p style="color:#ccc">Tutti gli eventi del Caffè dell'Industria. Clicca sull'evento per vedere i dettagli.</p>
+<details class="card"><summary><span class="tag">GIO 24 DIC</span><br><br><b>La Serata della Vigilia</b><p>La vigilia si festeggia da noi • Dalle 21:00</p><p style="color:#D2C4AA;font-weight:900;font-size:13px">CLICCA PER VEDERE I DETTAGLI →</p></summary><div class="dettaglio"><b>La Serata della Vigilia - Giovedì 24 Dicembre</b><br><br>- Sconti sui cocktail<br>- Sconti sugli shot<br>- ___________________________<br>- ___________________________<br>- ___________________________<br><br>Ti aspettiamo per festeggiare la vigilia insieme a noi.</div></details>
 <div class="card"><span class="tag">EVENTI IN ARRIVO</span><br><br><b>E molti altri eventi in programma per l'anno prossimo</b><p>Resta connesso, stiamo preparando tante serate.</p></div></section>
-
-<section id="info"><h2>INFO & DOVE TROVARCI</h2><p>Via Primo Maggio, Berlingo (BS)<br>18+ dopo le 22:00</p><div class="social"><a href="https://www.instagram.com/">📸 INSTAGRAM</a><a href="https://www.facebook.com/">👍 FACEBOOK</a><a href="https://www.tiktok.com/">🎵 TIKTOK</a></div><p style="color:#888;font-size:13px">Seguici sui social per restare aggiornato su eventi, serate e novità.</p></section>
+<section><h2>IL LOCALE</h2><div class="gal"><img src="locale1.jpg"><img src="logo2.jpg"></div></section>
+<section id="foto"><div class="qr"><h2>ERI QUI STASERA?</h2><p>Una vigilia unica, ricca di divertimento. Hai passato una bella serata? Carica la tua foto migliore. Le più belle le pubblichiamo noi.</p><br><a class="btn" style="background:#000;color:#fff;border-radius:20px;margin:0" href="https://docs.google.com/forms/d/e/1FAIpQLSe-nBvA2i1sWpA3_Lcki4A6wfYhWBioyroa0-2O97G-5UXmXQ/viewform?usp=publish-editor">CARICA LE TUE FOTO MIGLIORI</a><p style="font-size:12px;color:#555">Decidiamo sempre noi quali foto pubblicare.</p></div></section>
+<section><h2>INFO & DOVE TROVARCI</h2><p>Via Primo Maggio, Berlingo (BS)<br>18+ dopo le 22:00</p><div class="social"><a href="https://www.instagram.com/">📸 INSTAGRAM</a><a href="https://www.facebook.com/">👍 FACEBOOK</a><a href="https://www.tiktok.com/">🎵 TIKTOK</a></div><p style="color:#888;font-size:13px">Seguici sui social per restare aggiornato su eventi, serate e novità.</p></section>
 <footer>Caffè dell'Industria © 2026 - Berlingo</footer>
 </body></html>
